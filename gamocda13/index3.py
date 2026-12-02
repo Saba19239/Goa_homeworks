@@ -62,13 +62,34 @@ for i in range (1, 201):
 print(count)
 
 # 9)მომხმარებელს შეაყვანინე რიცხვი და იპოვე რიცხვების ჯამი თუ შეიყვანს 15 გამოუტანდს 1+5=6 
-cm = input("enter number: ")
-
+cm = int(input("enter number: "))
 sum = 0
 
-for x in cm:
-    sum += int(x)
+while cm > 0:
+    x = cm % 10
+    sum += x
+    cm //= 10
 
-print(cm)
+print(sum)
 # 10)შექმენი რიცხვის გამოცნობის თამაში და დაიტვალე რამდენჯერ შეიყვანს არასწორად 
+secret_num = 7
+wrong_guess = 0
+
+guess = int(input("guess number: "))
+
+while guess != secret_num:
+    wrong_guess += 1
+    print("wrong, again")
+    guess = int(input("guess number: "))
+
+print("correct")
+print("incorrect guesses: ", wrong_guess)
+
 # 11)1-100 მდე იპოვე ყველა რიცხვის ჯამი რომელიც იყოფა 2-ზე მაგრამ არ იყოფა 3-ზე
+toptal = 0
+
+for i in range(1, 101):
+    if i % 2 == 0 and i % 3 != 0:
+        toptal += i
+
+print(toptal)   
