@@ -1,0 +1,6 @@
+body {
+    background-image: url("https://fastly.picsum.photos/id/1018/500/500.jpg?hmac=oMRZn8SYyf1AoWeCyhpPIwhWsUV1QN1RFcYL1lijwLg");
+    background-size: 500px 500px;
+    background-repeat: repeat-y;
+    min-height: 2000px;
+}
