@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.relative-box {
+    width: 200px;
+    height: 200px;
+    background-color: #3498db;
+    position: relative;
+    top: 100px;
+    left: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
+
+.absolute-box {
+    width: 200px;
+    height: 200px;
+    background-color: #e67e22;
+    position: absolute;
+    top: 230px;
+    right: 140px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}
